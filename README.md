@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/arpitaawasthi03/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0682-baseball-game](https://github.com/arpitaawasthi03/DSA/tree/master/0682-baseball-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/arpitaawasthi03/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -162,4 +163,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/arpitaawasthi03/DSA/tree/master/0203-remove-linked-list-elements) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
