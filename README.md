@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/arpitaawasthi03/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0090-subsets-ii](https://github.com/arpitaawasthi03/DSA/tree/master/0090-subsets-ii) |
 | [0682-baseball-game](https://github.com/arpitaawasthi03/DSA/tree/master/0682-baseball-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/arpitaawasthi03/DSA/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2073-time-needed-to-buy-tickets](https://github.com/arpitaawasthi03/DSA/tree/master/2073-time-needed-to-buy-tickets) |
@@ -167,8 +168,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/arpitaawasthi03/DSA/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
+| [0090-subsets-ii](https://github.com/arpitaawasthi03/DSA/tree/master/0090-subsets-ii) |
 <!---LeetCode Topics End-->
