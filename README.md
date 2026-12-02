@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/arpitaawasthi03/DSA/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/arpitaawasthi03/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0090-subsets-ii](https://github.com/arpitaawasthi03/DSA/tree/master/0090-subsets-ii) |
@@ -174,4 +175,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0078-subsets](https://github.com/arpitaawasthi03/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/arpitaawasthi03/DSA/tree/master/0090-subsets-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/arpitaawasthi03/DSA/tree/master/0064-minimum-path-sum) |
+## Matrix
+|  |
+| ------- |
+| [0064-minimum-path-sum](https://github.com/arpitaawasthi03/DSA/tree/master/0064-minimum-path-sum) |
 <!---LeetCode Topics End-->
